@@ -1,7 +1,7 @@
 # UTEQ
 
 ##  Descripción
-Sistema basado en microservicios para navegación dentro del campus UTEQ
+Sistema basado en microservicios para navegación dentro la UTEQ
 y gestión de eventos institucionales.
 
 ##  Arquitectura
