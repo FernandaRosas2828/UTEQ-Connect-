@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+
+  ms-locations:
+    build: ./MS-Locations
+    ports:
+      - "3001:3001"
+
+  ms-events:
+    build: ./MS-Events
+    ports:
+      - "3002:3002"
+
+  ms-users:
+    build: ./MS-Users
+
+  ms-auth:
+    build: ./MS-Auth
+
+  ms-notifications:
+    build: ./MS-Notifications
+
+  ms-mail:
+    build: ./MS-Mail"
+
+  nginx:
+    image: nginx
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+    ports:
+      - "80:80"
